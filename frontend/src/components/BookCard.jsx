@@ -35,8 +35,8 @@ const BookCard = ({ book, onRefresh }) => {
       </p>
 
       <div className="actions">
-        <button onClick={handleIncrease}>＋</button>
-        <button onClick={handleDecrease}>－</button>
+        <button onClick={handleIncrease}>Add Copies</button>
+        <button onClick={handleDecrease}>Remove Copies</button>
         <button className="danger" onClick={handleDelete}>
           Delete
         </button>
